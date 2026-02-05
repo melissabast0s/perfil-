@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    background-color: hsl(0, 0%, 8%);
+    color: white;
+    font-family: 'Inter', Arial, Helvetica1, sans-serif;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+main{
+    background-color: hsl(0, 0%, 12%);
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+img {
+    width: 100px;
+
+    height: 100px;
+    border-radius: 50%;
+
+}
+
+.informação_perfil h1 {
+    font-size: 20px;
+    color: white;
+}
+
+.informação_perfil p {
+    color: hsl(75, 94%, 57%);
+
+}
